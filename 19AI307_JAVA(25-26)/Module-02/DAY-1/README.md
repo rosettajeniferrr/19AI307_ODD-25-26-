@@ -3,13 +3,15 @@
 ## QUESTION:
 Create a class Vehicle with attributes as number, type and owner.
 
-For example:
-Input	:
-TN10AB1234 Car Ravi
+For example: 
+
+Input	: 
+TN10AB1234 Car Ravi 
 TN22CD5678 Bike Meena
-Result:
-TN10AB1234 | Car | Ravi
-TN22CD5678 | Bike | Meena
+
+Result: 
+TN10AB1234 | Car | Ravi 
+TN22CD5678 | Bike | Meena 
 
 
 
