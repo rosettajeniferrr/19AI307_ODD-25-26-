@@ -68,9 +68,8 @@ public class Main{
 ```
 
 ## OUTPUT:
+<img width="722" height="440" alt="Screenshot 2026-12-09 152054" src="https://github.com/user-attachments/assets/e9618806-f01d-4de1-ab0b-614616fec885" />
 
-
-![Uploading image.png…]()
 
 ## RESULT:
 Thus, the Java program was successfully executed to perform arithmetic operations and generate the treasure code.
